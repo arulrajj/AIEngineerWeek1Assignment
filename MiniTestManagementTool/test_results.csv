@@ -1,0 +1,5 @@
+Test ID,Test Name,Module,Status,Automation Tool
+TC001,Verify User Login,Authentication,Pass,NA
+TC002,Check Password Reset,Authentication,Fail,NA
+TC003,Cart Add Functionality,E-Commerce,Fail,Selenium
+TC004,API Checkout Validation,Payments,Fail,Playwright
